@@ -1,0 +1,10 @@
+{'coord': {'lon': 52.52, 'lat': 54.35
+    }, 
+'weather': [{'id': 803, 'main': 'Clouds', 'description': 'broken clouds', 'icon': '04d'}], 
+'base': 'stations', 
+'main': {'temp': 286.87, 'feels_like': 285.92, 'temp_min': 286.87, 'temp_max': 286.87, 'pressure': 1011, 'humidity': 62, 'sea_level': 1011, 'grnd_level': 980
+    }, 'visibility': 10000, 'wind': {'speed': 3.84, 'deg': 160, 'gust': 7.31
+    }, 'clouds': {'all': 62
+    }, 'dt': 1746889167, 'sys': {'country': 'RU', 'sunrise': 1746837266, 'sunset': 1746893897
+    }, 'timezone': 14400, 'id': 465795, 'name': 'Zabugrovka', 'cod': 200
+}
